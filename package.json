@@ -18,8 +18,8 @@
     "main": "./src/hull.js",
     "devDependencies": {
         "browserify": "~16.2.3",
-        "jshint": "~2.10.2",
-        "mocha": "~6.0.2"
+        "jshint": "~2.13.6",
+        "mocha": "~11.7.1"
     },
     "scripts": {
         "watch": "./node_modules/nodemon/bin/nodemon.js --watch src --exec \"./node_modules/browserify/bin/cmd.js ./src/hull.js --standalone hull > ./dist/hull.js\"",
